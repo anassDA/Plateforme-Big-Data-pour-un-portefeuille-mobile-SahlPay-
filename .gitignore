@@ -1,0 +1,26 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# Spark & Kafka & Checkpoints logs
+*.log
+metastore_db/
+derby.log
+.spark-staging/
+_spark_metadata/
+
+# Output Data Lake & Checkpoints (générés dynamiquement)
+data/checkpoints_*
+data/lake_*
+data/transactions_history.jsonl
+
+# OS files
+.DS_Store
+Thumbs.db
